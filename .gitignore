@@ -1,0 +1,8 @@
+# Local configuration and generated artifacts
+.vscode/
+__pycache__/
+*.pyc
+/telemetry.db
+/telemetry.db-*
+/report.json
+/import sqlite3.py

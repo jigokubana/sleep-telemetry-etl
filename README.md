@@ -87,4 +87,4 @@ The report is a JSON array, with one entry per user and end date. Durations are 
 
 The project was checked against both sample exports, repeated imports, a malformed JSON document and new synthetic records. Additional checks covered missing user metadata, null session entries, missing end timestamps and timestamps without seconds.
 
-The expected 15 session records and eight original records were verified, and the report was compared against an independent calculation. The implementation is a learning project developed by the author with AI-assisted review and guidance.
+The expected 15 session records and eight original records were verified, and the report was compared against an independent calculation. The implementation is a learning project.
